@@ -64,12 +64,13 @@ def train_pattern_submodel(model, param_grid):
             available_train_rows = X_train.dropna(subset=used_numerical_features)
 
             # To make sure every pattern has enough training rows for 4-fold cv, which could calculate the mean validation RMSE
-            if len(available_train_rows) < 4:
+            if len(available_train_rows) < cv.n_splits:
                 used_numerical_features = [col for col in used_numerical_features if col in backup_numerical_features]
-                print(f"Pattern {i + 1}: {len(test_rows)} test rows, no eligible training rows for 4 split ({len(available_train_rows)}), so using {len(X_train[used_numerical_features])} training rows.")
+                print(f"Pattern {i + 1}: {len(test_rows)} test rows, no eligible training rows for 4 split (only {len(available_train_rows)} samples), so using {len(X_train[used_numerical_features])} training rows.")
                 available_train_rows = X_train
-
-            print(f"Pattern {i + 1}: {len(test_rows)} test rows, {len(available_train_rows)} eligible training rows.")
+            else:
+                print(f"Pattern {i + 1}: {len(test_rows)} test rows, {len(available_train_rows)} eligible training rows.")
+            
             cols_to_use = used_numerical_features + categorical_features
             model_key = tuple(cols_to_use)
             sub_X_train = available_train_rows[cols_to_use]
