@@ -26,7 +26,7 @@ def train_pattern_submodel(model, param_grid):
     from sklearn.svm import SVR
     from pattern_submodel_training import train_pattern_submodel
 
-    results = train_pattern_submodel(
+    results_by_seed = train_pattern_submodel(
         SVR(kernel="rbf"), 
         {"C": [0.1, 1, 10], "gamma": [1, 10, 100]},
     )
