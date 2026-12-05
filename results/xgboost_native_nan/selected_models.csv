@@ -1,0 +1,6 @@
+seed,target_scale,max_depth,reg_lambda,n_trees,training_properties,test_properties
+42,raw,4,1.0,70,23906,5977
+7,raw,4,1.0,81,23906,5977
+123,raw,4,10.0,149,23906,5977
+2024,raw,4,1.0,110,23906,5977
+2025,raw,4,1.0,87,23906,5977

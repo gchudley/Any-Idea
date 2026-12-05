@@ -1,0 +1,2 @@
+seed,property_id,property_use,floor_area_sqft,office_workers_missing,target_scale,reference_model_units,reference_eui,predicted_model_units,predicted_eui,observed_eui
+42,33728645,Multifamily Housing,59628.0,True,raw,5357.57568359375,5357.57568359375,230.3052215576172,230.3052215576172,9.9

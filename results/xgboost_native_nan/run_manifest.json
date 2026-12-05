@@ -1,0 +1,22 @@
+{
+  "cleaned_csv_sha256": "8dc2aa0c1c5ff6fac75843b2403622fb071f552417be3c7f2f4b10b790c130ba",
+  "id_source_csv_sha256": "b07f5a5ce55df1792d25c4c2434fa3053092ac30cca85a5e1037ff51fe9ef986",
+  "seeds": [
+    42,
+    7,
+    123,
+    2024,
+    2025
+  ],
+  "cv_folds": 4,
+  "test_fraction": 0.2,
+  "early_stop_fraction_of_fold_training": 0.15,
+  "patience": 30,
+  "tree_cap": 600,
+  "permutation_repeats": 10,
+  "explanation_seed": 42,
+  "split_order": "unique property_id in CSV first-appearance order, sklearn train_test_split; shuffled KFold on outer train IDs",
+  "cv_metric": "arithmetic mean of four original-unit validation RMSEs",
+  "reported_sd": "sample standard deviation across seeds (ddof=1)",
+  "data_scope": "current team cleaned CSV with its existing feature-selection rules"
+}

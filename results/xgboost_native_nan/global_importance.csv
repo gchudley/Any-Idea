@@ -1,0 +1,58 @@
+feature,label,permutation_delta_rmse,permutation_sd,mean_absolute_shap
+second_use_gfa_sqft,Second-use floor area,-210.57918241173684,350.65647672327947,41.23413261626104
+third_use_gfa_sqft,Third-use floor area,0.0,0.0,0.0012226971464565216
+year_built,Year built,519.972034898305,9006.60437963796,712.0261721270767
+number_of_buildings,Buildings on property,0.07542274130537407,0.02411199116156034,6.13568449064264
+occupancy,Occupancy,1.2548228985986498,0.24123104636758094,2.5730681539638915
+medical_office_gross_floor,Medical office area,0.0,0.0,0.0
+medical_office_number_of,Medical office computers,0.0,0.0,0.0
+medical_office_number_of_1,Medical office MRI machines,0.0,0.0,0.0
+medical_office_number_of_2,Medical office workers,0.0,0.0,0.0
+medical_office_percent_that,Medical office cooling coverage,0.0,0.0,0.0
+medical_office_percent_that_1,Medical office heating coverage,0.0,0.0,0.0
+medical_office_weekly,Medical office weekly hours,0.0,0.0,0.0
+k_12_school_gross_floor_area,School floor area,0.0,0.0,0.0
+multifamily_housing_gross,Multifamily floor area,64890.191509118245,1038.5354556222935,5216.047300520321
+multifamily_housing_number,Bedrooms,-2103.9312536908647,5.518569248493571,236.7316334599812
+multifamily_housing_number_1,Bedroom density,53778.27161682659,531.7888094733974,4278.943816469808
+multifamily_housing_number_2,In-unit laundry hookups,0.0,0.0,0.0
+multifamily_housing_number_3,Shared laundry hookups,0.026631800784525695,0.19575354225876893,0.7908730684753563
+multifamily_housing_number_4,High-rise housing units,272.019288731445,350.1845104611177,233.24191881945364
+multifamily_housing_percent,Housing cooling coverage,78.19466127804189,223.27707092962993,36.65692646678563
+multifamily_housing_percent_1,Housing heating coverage,12.384444119870022,30.95714171580928,67.77468155769475
+multifamily_housing_total,Residential units,-4012.084929916884,210.88147395216754,803.7723655477304
+multifamily_housing_total_1,Residential unit density,-4439.102880163341,476.18104883638495,577.5066499906338
+multifamily_housing_number_5,High-rise unit density,0.0,0.0,0.0
+multifamily_housing_number_6,Mid-rise housing units,0.0,0.0,0.0
+multifamily_housing_number_7,Mid-rise unit density,0.0,0.0,0.0
+office_gross_floor_area_ft,Office floor area,0.026380904950929106,0.12819908884969713,0.8254229201831924
+office_number_of_computers,Office computers,0.020037815631076226,0.04315724848330453,0.368572757000835
+office_number_of_workers,Office workers,0.0014760900325200056,0.003125534664528146,0.06731296265839044
+office_percent_that_can_be,Office cooling coverage,0.0,0.0,0.0
+office_percent_that_can_be_1,Office heating coverage,0.0,0.0,0.0
+office_weekly_operating_hours,Office weekly hours,0.0,0.0,0.0
+office_worker_density_number,Office worker density,0.0,0.0,0.0
+parking_open_parking_lot,Open parking area,0.0,0.0,0.0
+parking_completely_enclosed,Enclosed parking area,0.0,0.0,0.0
+parking_partially_enclosed,Covered parking area,0.0,0.0,0.0
+restaurant_gross_floor_area,Restaurant floor area,0.0,0.0,0.0
+restaurant_weekly_operating,Restaurant weekly hours,0.0,0.0,0.0
+restaurant_worker_density,Restaurant worker density,0.0,0.0,0.0
+retail_store_gross_floor,Retail floor area,3.525527310540201,0.48342407529090486,20.3554420158459
+retail_store_number_of_walk,Retail walk-in refrigeration units,0.005556280721793883,0.004261562563361088,1.0639660619629332
+retail_store_number_of_open,Retail refrigerated display cases,0.0,0.0,0.0
+property_gfa_self_reported,Property floor area,-741.8846668601276,99.86860648424191,1352.4781270793833
+number_of_active_energy_meters,Active energy meters,381.3330535477013,73.70256138982126,61.85408014339289
+number_of_active_energy_meters_2,Excluded energy meters,-0.00010464340230100788,0.0006931889926710199,0.14435352334434498
+number_of_active_it_meters,Active IT meters,0.0,0.0,0.0
+aggregate_meter_s_electric_number_of_individual_meters_included,Individual electric meters in aggregates,0.0,0.0,0.0
+latitude,Latitude,3811.491693832286,5026.868189327659,400.49908947118433
+longitude,Longitude,-2490.5126096241197,13033.739341162269,639.4828734668338
+primary_property_type_self,Primary property use,4.578230292120861,1.5101175743191884,33.61360318102385
+_2nd_largest_property_use,Second-largest use,0.997323394875275,0.2627798408418777,3.5377936395380996
+_3rd_largest_property_use,Third-largest use,0.005803617283527273,0.01619398243972314,0.6397611687459415
+metered_areas_water,Water metering coverage,0.18605884500138928,0.15466250367741308,0.31224976378538666
+multifamily_housing_government,Affordable-housing subsidy,-1447.332932066897,2530.320145829065,66.44720848208588
+multifamily_housing_resident,Resident population,-546.7874394735503,876.045593247698,23.027536927663963
+electric_distribution_utility,Electric utility,0.0,0.0,0.0
+borough,Borough,1924.6187881936662,7353.078815461311,699.280691324595

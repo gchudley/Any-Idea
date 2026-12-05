@@ -1,0 +1,31 @@
+feature,contribution,label,reported_value
+year_built,0.04232707992196083,Year built,1937
+number_of_buildings,0.00022763918968848884,Number of buildings,1
+occupancy,0.005927219986915588,Occupancy,100
+multifamily_housing_gross,-4.233830850353115e-07,Multifamily floor area,59628.0
+multifamily_housing_number,-5.071096165920608e-05,Multifamily housing number,64.0
+multifamily_housing_number_1,-0.029279978945851326,Bedroom density,1.07332
+multifamily_housing_number_3,-0.001704102149233222,Multifamily housing number 3,9.0
+multifamily_housing_number_4,-0.003359604859724641,Multifamily housing number 4,0.0
+multifamily_housing_percent,0.0006248367135412991,Multifamily housing percent,100.0
+multifamily_housing_percent_1,-0.0006859770510345697,Multifamily housing percent 1,100.0
+multifamily_housing_total,-0.00019848914234898984,Multifamily housing total,58.0
+multifamily_housing_total_1,-0.005891599226742983,Residential unit density,0.9727
+multifamily_housing_number_5,-0.002970245201140642,Multifamily housing number 5,0.0
+multifamily_housing_number_6,-0.001099625020287931,Multifamily housing number 6,58.0
+multifamily_housing_number_7,-0.00032059327349998057,Multifamily housing number 7,0.9727
+property_gfa_self_reported,-0.0005205947672948241,Property floor area,59628.0
+number_of_active_energy_meters,0.004418079275637865,Number of active energy meters,6
+number_of_active_energy_meters_2,-0.05762002244591713,Number of active energy meters 2,2
+number_of_active_it_meters,0.0,Number of active it meters,0
+aggregate_meter_s_electric_number_of_individual_meters_included,0.0,Aggregate meter s electric number of individual meters included,0
+latitude,-0.02376961149275303,Latitude,40.751327
+longitude,0.03314941003918648,Longitude,-73.885533
+primary_property_type_self,-0.0001332697574980557,Primary property use,Multifamily Housing
+_2nd_largest_property_use,-0.005500345341829416,2nd largest property use,
+_3rd_largest_property_use,-0.0033222240532211345,3rd largest property use,
+metered_areas_water,0.004817878891117289,Metered areas water,Whole Property
+multifamily_housing_government,-0.00031214953924063593,Multifamily housing government,No
+multifamily_housing_resident,3.025297837666585e-05,Multifamily housing resident,No specific resident population
+electric_distribution_utility,0.0,Electric distribution utility,Consolidated Edison Co-NY Inc
+borough,-0.010324163788027363,Borough,QUEENS

@@ -1,0 +1,58 @@
+seed,property_id,feature,label,reported_value,shap_contribution,model_unit
+42,33728645,second_use_gfa_sqft,Second-use floor area,,24.987342834472656,kBtu/ft²/year
+42,33728645,third_use_gfa_sqft,Third-use floor area,,-0.0005791528383269906,kBtu/ft²/year
+42,33728645,year_built,Year built,1937,-43.04838943481445,kBtu/ft²/year
+42,33728645,number_of_buildings,Buildings on property,1,2.528090476989746,kBtu/ft²/year
+42,33728645,occupancy,Occupancy,100,0.4455403685569763,kBtu/ft²/year
+42,33728645,medical_office_gross_floor,Medical office area,,0.0,kBtu/ft²/year
+42,33728645,medical_office_number_of,Medical office computers,,0.0,kBtu/ft²/year
+42,33728645,medical_office_number_of_1,Medical office MRI machines,,0.0,kBtu/ft²/year
+42,33728645,medical_office_number_of_2,Medical office workers,,0.0,kBtu/ft²/year
+42,33728645,medical_office_percent_that,Medical office cooling coverage,,0.0,kBtu/ft²/year
+42,33728645,medical_office_percent_that_1,Medical office heating coverage,,0.0,kBtu/ft²/year
+42,33728645,medical_office_weekly,Medical office weekly hours,,0.0,kBtu/ft²/year
+42,33728645,k_12_school_gross_floor_area,School floor area,,0.0,kBtu/ft²/year
+42,33728645,multifamily_housing_gross,Multifamily floor area,59628.0,-1991.161376953125,kBtu/ft²/year
+42,33728645,multifamily_housing_number,Bedrooms,64.0,-96.00194549560547,kBtu/ft²/year
+42,33728645,multifamily_housing_number_1,Bedroom density,1.07332,-1798.8546142578125,kBtu/ft²/year
+42,33728645,multifamily_housing_number_2,In-unit laundry hookups,,0.0,kBtu/ft²/year
+42,33728645,multifamily_housing_number_3,Shared laundry hookups,9.0,-4.768929481506348,kBtu/ft²/year
+42,33728645,multifamily_housing_number_4,High-rise housing units,0.0,258.9598693847656,kBtu/ft²/year
+42,33728645,multifamily_housing_percent,Housing cooling coverage,100.0,-15.671368598937988,kBtu/ft²/year
+42,33728645,multifamily_housing_percent_1,Housing heating coverage,100.0,-36.4190788269043,kBtu/ft²/year
+42,33728645,multifamily_housing_total,Residential units,58.0,-278.4100036621094,kBtu/ft²/year
+42,33728645,multifamily_housing_total_1,Residential unit density,0.9727,-236.92953491210938,kBtu/ft²/year
+42,33728645,multifamily_housing_number_5,High-rise unit density,0.0,0.0,kBtu/ft²/year
+42,33728645,multifamily_housing_number_6,Mid-rise housing units,58.0,0.0,kBtu/ft²/year
+42,33728645,multifamily_housing_number_7,Mid-rise unit density,0.9727,0.0,kBtu/ft²/year
+42,33728645,office_gross_floor_area_ft,Office floor area,,-0.7569495439529419,kBtu/ft²/year
+42,33728645,office_number_of_computers,Office computers,,-0.14869342744350433,kBtu/ft²/year
+42,33728645,office_number_of_workers,Office workers,,-0.02797693759202957,kBtu/ft²/year
+42,33728645,office_percent_that_can_be,Office cooling coverage,,0.0,kBtu/ft²/year
+42,33728645,office_percent_that_can_be_1,Office heating coverage,,0.0,kBtu/ft²/year
+42,33728645,office_weekly_operating_hours,Office weekly hours,,0.0,kBtu/ft²/year
+42,33728645,office_worker_density_number,Office worker density,,0.0,kBtu/ft²/year
+42,33728645,parking_open_parking_lot,Open parking area,,0.0,kBtu/ft²/year
+42,33728645,parking_completely_enclosed,Enclosed parking area,,0.0,kBtu/ft²/year
+42,33728645,parking_partially_enclosed,Covered parking area,,0.0,kBtu/ft²/year
+42,33728645,restaurant_gross_floor_area,Restaurant floor area,,0.0,kBtu/ft²/year
+42,33728645,restaurant_weekly_operating,Restaurant weekly hours,,0.0,kBtu/ft²/year
+42,33728645,restaurant_worker_density,Restaurant worker density,,0.0,kBtu/ft²/year
+42,33728645,retail_store_gross_floor,Retail floor area,,-21.722593307495117,kBtu/ft²/year
+42,33728645,retail_store_number_of_walk,Retail walk-in refrigeration units,,-0.36055558919906616,kBtu/ft²/year
+42,33728645,retail_store_number_of_open,Retail refrigerated display cases,,0.0,kBtu/ft²/year
+42,33728645,property_gfa_self_reported,Property floor area,59628.0,-901.3156127929688,kBtu/ft²/year
+42,33728645,number_of_active_energy_meters,Active energy meters,6,-28.147565841674805,kBtu/ft²/year
+42,33728645,number_of_active_energy_meters_2,Excluded energy meters,2,0.046504873782396317,kBtu/ft²/year
+42,33728645,number_of_active_it_meters,Active IT meters,0,0.0,kBtu/ft²/year
+42,33728645,aggregate_meter_s_electric_number_of_individual_meters_included,Individual electric meters in aggregates,0,0.0,kBtu/ft²/year
+42,33728645,latitude,Latitude,40.751327,-58.16699981689453,kBtu/ft²/year
+42,33728645,longitude,Longitude,-73.885533,-138.87335205078125,kBtu/ft²/year
+42,33728645,primary_property_type_self,Primary property use,Multifamily Housing,-16.12472516298294,kBtu/ft²/year
+42,33728645,_2nd_largest_property_use,Second-largest use,,-1.8854875564575195,kBtu/ft²/year
+42,33728645,_3rd_largest_property_use,Third-largest use,,0.18260306119918823,kBtu/ft²/year
+42,33728645,metered_areas_water,Water metering coverage,Whole Property,0.07303881645202637,kBtu/ft²/year
+42,33728645,multifamily_housing_government,Affordable-housing subsidy,No,-31.391109466552734,kBtu/ft²/year
+42,33728645,multifamily_housing_resident,Resident population,No specific resident population,-9.84623447433114,kBtu/ft²/year
+42,33728645,electric_distribution_utility,Electric utility,Consolidated Edison Co-NY Inc,0.0,kBtu/ft²/year
+42,33728645,borough,Borough,QUEENS,295.53930070996284,kBtu/ft²/year
