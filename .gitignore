@@ -6,3 +6,4 @@ data/*.csv
 data/*.csv.gz
 .DS_Store
 .vscode/
+src/__pycache__/
